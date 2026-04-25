@@ -1,0 +1,16 @@
+Administrator
+Guest
+vagrant
+cloudbase-init
+krbtgt
+tywin.lannister
+jaime.lannister
+cersei.lannister
+tyron.lannister
+robert.baratheon
+joffrey.baratheon
+renly.baratheon
+stannis.baratheon
+petyer.baelish
+lord.varys
+maester.pycelle
